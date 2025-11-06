@@ -1,0 +1,61 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#countdown{
+    height: 55vh;
+    width: 55vw;
+    border-radius: 1rem;
+    background-color: rgb(21, 21, 21);
+    color: white;
+    display: grid;
+    grid-template-rows: 0.5fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+#header,#day{
+    grid-column: 1/4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#day{
+    font-size: 5vw;
+    flex-direction: column;   
+}
+
+#hours,#minutes,#seconds{
+    font-size: 3vw;
+    color: chartreuse;
+}
+
+#title{
+    font-size: 3vw;
+    color: gold;
+}
+
+#day1{
+    font-size: 2vw;
+}
+
+#hour,#minute,#second{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 5vw;
+}
+
+#hour1,#minute1,#second1{
+    font-size: 1.5vw;
+}
